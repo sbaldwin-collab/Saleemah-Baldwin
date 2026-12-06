@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeaderHero } from './components/HeaderHero';
-import { MusicPlayerBar } from './components/MusicPlayerBar';
 import { ExecutiveProfileSection } from './components/ExecutiveProfileSection';
 import { PressReleaseSection } from './components/PressReleaseSection';
 import { SpeakingTopicsSection } from './components/SpeakingTopicsSection';
@@ -41,9 +40,6 @@ export default function App() {
       <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8 space-y-10 sm:space-y-12">
         {/* Header Hero */}
         <HeaderHero onRequestInterview={() => handleOpenInterviewModal('')} />
-
-        {/* Generative Ambient Music Player */}
-        <MusicPlayerBar onShowToast={showToast} />
 
         {/* Executive Profile Section */}
         <ExecutiveProfileSection
