@@ -20,6 +20,7 @@ export function Navbar({ onRequestInterview, onShowToast }: NavbarProps) {
   }, []);
 
   const navLinks = [
+    { name: 'Speaking & Books', href: '#working-together' },
     { name: 'Executive Profile', href: '#profile' },
     { name: 'Press Release', href: '#press-release' },
     { name: 'Keynote Topics', href: '#speaking' },

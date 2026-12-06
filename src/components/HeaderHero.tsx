@@ -96,6 +96,12 @@ export function HeaderHero({ onRequestInterview }: HeaderHeroProps) {
           >
             <img
               src="https://cdn.bmapinc.com/articles/IW/iw_6a67cabc3787c_the_future_of_enterprise_technology_isn_t_more_ai.png"
+              onError={({currentTarget: image}) => {
+                if (image.dataset.fallback) return;
+                image.dataset.fallback = 'true';
+                image.src = import.meta.env.BASE_URL + 'assets/headshots/saleemah-baldwin-executive-headshot-navy.png';
+                image.alt = 'Saleemah Baldwin, featured in Influential Women Magazine';
+              }}
               alt="The Future of Enterprise Technology Isn't More AI—It's Better Integration"
               className="w-full h-full object-cover object-center hover:scale-[1.02] transition-transform duration-300"
             />

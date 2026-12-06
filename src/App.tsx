@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeaderHero } from './components/HeaderHero';
+import { CommercialOfferings } from './components/CommercialOfferings';
 import { ExecutiveProfileSection } from './components/ExecutiveProfileSection';
 import { PressReleaseSection } from './components/PressReleaseSection';
 import { SpeakingTopicsSection } from './components/SpeakingTopicsSection';
@@ -30,6 +31,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-sky-500/30 selection:text-sky-200">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-slate-950 focus:p-3 focus:text-sky-200">Skip to main content</a>
       {/* Sticky Navigation Bar */}
       <Navbar
         onRequestInterview={() => handleOpenInterviewModal('')}
@@ -37,9 +39,10 @@ export default function App() {
       />
 
       {/* Main Content Container matching max-w-1000px */}
-      <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8 space-y-10 sm:space-y-12">
+      <main id="main-content" className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8 space-y-10 sm:space-y-12">
         {/* Header Hero */}
         <HeaderHero onRequestInterview={() => handleOpenInterviewModal('')} />
+        <CommercialOfferings />
 
         {/* Executive Profile Section */}
         <ExecutiveProfileSection
