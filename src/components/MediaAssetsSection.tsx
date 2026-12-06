@@ -41,18 +41,6 @@ export function MediaAssetsSection({ onShowToast }: MediaAssetsSectionProps) {
                 decoding="async"
               />
             </div>
-            <figcaption className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 px-4 py-4 sm:px-5">
-              <h3 className="text-base font-semibold text-slate-100">Executive Headshot</h3>
-              <a
-                href={headshotBase + photo.file}
-                download={`Saleemah-Baldwin-Executive-Headshot-${String(index + 1).padStart(2, '0')}.${photo.extension}`}
-                aria-label={`Download High-Resolution Headshot ${index + 1} of Saleemah Baldwin`}
-                className={downloadClass}
-              >
-                <Download aria-hidden="true" className="h-4 w-4 text-sky-300" />
-                Download High-Resolution Headshot
-              </a>
-            </figcaption>
           </figure>
         ))}
       </div>
