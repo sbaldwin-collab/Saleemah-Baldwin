@@ -25,7 +25,6 @@ export function Navbar({ onRequestInterview, onShowToast }: NavbarProps) {
     { name: 'Keynote Topics', href: '#speaking' },
     { name: 'Quotes', href: '#quotes' },
     { name: 'Assets', href: '#assets' },
-    { name: 'Audio', href: '#music-generator' },
     { name: 'Contact Form', href: '#contact' },
   ];
 
