@@ -14,7 +14,7 @@ export function CommercialOfferings() {
       </header>
       <div className="flex flex-wrap gap-3" aria-label="Popular actions">
         <a className={primary} href="#inquiry-bookings">Book Me to Speak</a>
-        <a className={secondary} href="#featured-book">Get book updates</a>
+        <a className={secondary} href="#featured-book">Explore the book</a>
         <a className={secondary} href="#inquiry-media">Media &amp; Interview Inquiries</a>
       </div>
 
