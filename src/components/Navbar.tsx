@@ -77,7 +77,7 @@ export function Navbar({ onRequestInterview, onShowToast }: NavbarProps) {
         </nav>
 
         {/* Action CTAs */}
-        <div className="hidden sm:flex items-center gap-2.5">
+        <div className="hidden lg:flex items-center gap-2.5">
           <button
             id="nav-print-btn"
             onClick={handlePrint}
@@ -107,7 +107,7 @@ export function Navbar({ onRequestInterview, onShowToast }: NavbarProps) {
         </div>
 
         {/* Mobile Hamburger Toggle */}
-        <div className="flex sm:hidden items-center gap-2">
+        <div className="flex lg:hidden items-center gap-2">
           <button
             id="mobile-interview-btn"
             onClick={onRequestInterview}
@@ -151,7 +151,7 @@ export function Navbar({ onRequestInterview, onShowToast }: NavbarProps) {
               className="w-full flex items-center justify-center gap-2 py-2 text-xs font-semibold text-slate-200 bg-slate-900 border border-slate-700 rounded-lg"
             >
               <Download className="w-3.5 h-3.5 text-sky-400" />
-              Download Press Kit One-Sheet
+              Download Executive Bio (TXT)
             </button>
             <button
               onClick={() => {
