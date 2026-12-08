@@ -37,8 +37,8 @@ export function CommercialOfferings() {
           <h3 className="text-xl font-bold">Make Your Prompts Pay Off</h3>
           <p className="text-sm text-slate-300">How to Use AI to Save Time, Create Products, and Sell Services</p>
           <p className="text-sm leading-relaxed text-slate-300">Fifteen chapters, practical examples, and a 30-day workbook help readers test ideas and verify what they build.</p>
-          <a className={primary + ' self-start'} href="https://make-your-prompts-pay-off.saleemahbaldwin.chatgpt.site/">Official book page</a>
-          <p className="text-sm font-medium text-sky-200">Retail availability has not yet been confirmed.</p>
+          <a className={primary + ' self-start'} href="https://make-your-prompts-pay-off.pages.dev/">Official book page</a>
+          <p className="text-sm font-medium text-sky-200">The Kindle edition is now live. The paperback is still publishing.</p>
           <a className={secondary + ' self-start'} href="#inquiry-press">Ask about bulk copies or educational licensing</a>
         </article>
         <article className={card}>
