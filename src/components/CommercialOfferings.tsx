@@ -39,6 +39,7 @@ export function CommercialOfferings() {
           <p className="text-sm leading-relaxed text-slate-300">Fifteen chapters, practical examples, and a 30-day workbook help readers test ideas and verify what they build.</p>
           <a className={primary + ' self-start'} href="https://make-your-prompts-pay-off.pages.dev/">Official book page</a>
           <p className="text-sm font-medium text-sky-200">The Kindle edition is now live. The paperback is still publishing.</p>
+          <a className={secondary + ' self-start'} href={import.meta.env.BASE_URL + 'make-your-prompts-pay-off-press-release.html'}>Read the Kindle launch press release</a>
           <a className={secondary + ' self-start'} href="#inquiry-press">Ask about bulk copies or educational licensing</a>
         </article>
         <article className={card}>
