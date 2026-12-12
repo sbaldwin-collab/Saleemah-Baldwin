@@ -22,7 +22,7 @@ export function CommercialOfferings() {
         <article aria-labelledby="signature-keynote" className={card}>
           <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Signature keynote</p>
           <h3 id="signature-keynote" className="text-xl font-bold">Build Before You’re Funded</h3>
-          <p className="text-sm leading-relaxed text-slate-300">A conversation about empty-leg flights became the Deadhead prototype. Using that example, Saleemah shows audiences how to define a real problem, give AI a clear assignment, and test the result before asking anyone to fund it.</p>
+          <p className="text-sm leading-relaxed text-slate-300">Saleemah shows audiences how to define a real problem, give AI a clear assignment, and test the result before asking anyone to fund it.</p>
           <p className="text-sm leading-relaxed text-slate-300">For founders, colleges, professional associations and workforce programs. Ask about dates, format and audience fit. An inquiry does not reserve a date.</p>
           <a className={secondary + ' self-start'} href={asset('saleemah-baldwin-speaker-one-sheet.pdf')} download>Download speaker one-sheet (PDF)</a>
         </article>
